@@ -1,0 +1,19 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+httpx==0.28.1
+python-dotenv==1.0.1
+
+# Research: web search and clean article text
+ddgs==9.16.0
+trafilatura==2.3.1
+
+# Embeddings (BGE-small) and verification (DeBERTa-v3)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1
+sentence-transformers==6.1.0
+transformers==5.20.1
+
+# SEO
+keybert==0.9.0
+spacy>=3.7  # voice profiling; also run: python -m spacy download en_core_web_sm
+textstat==0.7.13

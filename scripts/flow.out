@@ -1,0 +1,25 @@
+9:30:34 PM edit section: Staying Hydrated: The Basics
+9:34:44 PM   after edit claims {"verified":36,"conflicted":1,"unverified":9} version 2
+9:34:44 PM approve without confirm -> 409 needs confirm
+9:34:44 PM approved: Approved
+9:34:44 PM published: Published http://localhost:5000/demo-site/6b05b449b2eb658b6e26fc66/benefits-of-drinking-water
+9:34:44 PM   demo page has title: true length 10994 has refs: true
+node:internal/modules/package_json_reader:301
+  throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+        ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'mongodb' imported from E:\blogbuddy\scripts\flow.mjs
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+    at packageResolve (node:internal/modules/esm/resolve:769:81)
+    at moduleResolve (node:internal/modules/esm/resolve:860:18)
+    at defaultResolve (node:internal/modules/esm/resolve:992:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+    at #resolve (node:internal/modules/esm/loader:701:17)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+    at onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:650:32) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v24.13.1

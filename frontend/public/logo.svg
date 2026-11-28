@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a1366"/><stop offset="1" stop-color="#0d0722"/></linearGradient>
+  <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="0.5" stop-color="#8b3cf0"/><stop offset="1" stop-color="#e03cc8"/></linearGradient>
+  <linearGradient id="hi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="star" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#f0abfc"/></linearGradient>
+  <radialGradient id="g1" cx="0.2" cy="0.1" r="0.8"><stop offset="0" stop-color="#7c3aed" stop-opacity="0.65"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2" cx="0.9" cy="0.95" r="0.7"><stop offset="0" stop-color="#06b6d4" stop-opacity="0.45"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient>
+  <clipPath id="r"><rect width="512" height="512" rx="116"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#g1)"/><rect width="512" height="512" fill="url(#g2)"/>
+  <rect x="3" y="3" width="506" height="506" rx="113" fill="none" stroke="#fff" stroke-opacity="0.16" stroke-width="3"/>
+</g>
+<g transform="translate(88 70) scale(0.6)">
+  <path d="M100 84 Q100 56 128 56 H300 C400 56 450 106 450 176 C450 226 424 262 382 280 C440 296 480 336 480 400 C480 480 424 520 320 520 H128 Q100 520 100 492 Z M200 148 V240 H292 C328 240 346 222 346 194 C346 166 328 148 292 148 Z M200 318 V428 H304 C348 428 372 408 372 372 C372 336 346 318 304 318 Z" fill="#000" fill-opacity="0.35" fill-rule="evenodd" transform="translate(10 16)"/>
+  <path d="M100 84 Q100 56 128 56 H300 C400 56 450 106 450 176 C450 226 424 262 382 280 C440 296 480 336 480 400 C480 480 424 520 320 520 H128 Q100 520 100 492 Z M200 148 V240 H292 C328 240 346 222 346 194 C346 166 328 148 292 148 Z M200 318 V428 H304 C348 428 372 408 372 372 C372 336 346 318 304 318 Z" fill="url(#b)" fill-rule="evenodd"/>
+  <path d="M100 84 Q100 56 128 56 H300 C400 56 450 106 450 176 C450 226 424 262 382 280 C440 296 480 336 480 400 C480 480 424 520 320 520 H128 Q100 520 100 492 Z M200 148 V240 H292 C328 240 346 222 346 194 C346 166 328 148 292 148 Z M200 318 V428 H304 C348 428 372 408 372 372 C372 336 346 318 304 318 Z" fill="url(#hi)" fill-rule="evenodd"/>
+</g>
+<path d="M410 78 C414 104 424 114 450 118 C424 122 414 132 410 158 C406 132 396 122 370 118 C396 114 406 104 410 78 Z" fill="url(#star)"/>
+</svg>
